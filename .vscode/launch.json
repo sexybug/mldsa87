@@ -26,8 +26,14 @@
                     "description": "Set Disassembly Flavor to Intel",
                     "text": "-gdb-set disassembly-flavor intel",
                     "ignoreFailures": true
+                },
+                {
+                    "description": "Set Hexadecimal Format",
+                    "text": "-gdb-set output-radix 16",
+                    "ignoreFailures": true
                 }
-            ]
+            ],
+            "preLaunchTask": "build"
         }
 
     ]

@@ -233,3 +233,4 @@ clean:
 	rm -f PQCgenKAT_sign2aes
 	rm -f PQCgenKAT_sign3aes
 	rm -f PQCgenKAT_sign5aes
+	rm -f PQCgenKAT_sign.exe
