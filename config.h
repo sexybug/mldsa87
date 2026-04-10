@@ -7,7 +7,7 @@
 //#define DBENCH
 
 #ifndef DILITHIUM_MODE
-#define DILITHIUM_MODE 5
+#define DILITHIUM_MODE 3
 #endif
 
 #if DILITHIUM_MODE == 2
